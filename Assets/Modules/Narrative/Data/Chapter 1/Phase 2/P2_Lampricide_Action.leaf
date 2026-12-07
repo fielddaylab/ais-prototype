@@ -37,7 +37,7 @@ $call SetBackground("bg/town-hall-bg.png")
        There's a murmur through the crowd.
 
 {@You}
-       Lampricide is safe and very effective, so we'd like funding for the program.
+       Lampricide is safe and very effective, so we'd like more funding for the program.
 
 {@Mayor}
        I can see there are some questions in the crowd, so we'll go through those first. 
@@ -46,7 +46,7 @@ $call SetBackground("bg/town-hall-bg.png")
        How do you know this chemical isn't gonna kill everything and not just the lamprey?
 
 {@You}
-       Lampricide only affects sea lamprey and won't hurt any of the other fish. 
+       Lampricide is applied in a way that only kills sea lamprey and not other fish or native lamprey. 
        And by controlling the sea lamprey population, the other fish you need will be protected. 
 
 {@Grandparent}
@@ -101,7 +101,7 @@ $call SetBackground("bg/town-hall-bg.png")
 {@}
        You're left watching the rest of the town walk out of the townhall. 
        You think about their private dreams and hopes, all rushing down the town's streets to the lake. 
-       The photo of the sea lamprey mocks you from your pocket. It nips at your ears. 
+       The photo of the sea lamprey mocks you from your pocket. s
 
 {@Lamprey}
        There's no time like the present for me. When I'm done, where will the past you remember be?

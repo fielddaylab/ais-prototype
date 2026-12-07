@@ -41,7 +41,7 @@ $call SetBackground("bg/research-lab-bg.png")
        Which are...?
 
 {@Arjan}
-       Pheromones are scents that some animals produce to communicate with others. 
+       Pheromones are chemical signals emmited by some organisms to communicate with others. 
        In this case, I'm looking at two particular pheromones that sea lamprey utilize.
        One which is a warning of danger, and another which is to signal to a potential mate.
 
@@ -111,7 +111,7 @@ $call  ClearVisibleLines()
 
 {@You}
        Hello everyone. It's me, Ana, with Sea Grant again. We're looking into a new program in conjunction with the university.
-       We would use pheromones, or scents that sea lamprey are sensitive to, to make traps more effective.
+       We would use pheromones to make traps more effective.
 
 {@Fisher}
        Is this about putting more chemicals in the water?
@@ -125,7 +125,7 @@ $call  ClearVisibleLines()
 {@You}
        It's true that people are exposed to harmful chemicals sometimes. We have to be vigilant about that.
        But the goal of scientists working for public health isn't to poison you. They do a lot of research to make sure things are safe.
-       I understand if you are hesitant. I understand that indigenous communities might not want chemical intervention. 
+       I understand if you are hesitant. I understand that some communities might not want chemical intervention. 
        And if that's the consensus that the town decides on, me and all the scientists will accept it. All we ask is that you give it a chance.
 
 {@}

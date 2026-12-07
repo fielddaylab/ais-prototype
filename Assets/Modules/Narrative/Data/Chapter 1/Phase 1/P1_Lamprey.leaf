@@ -38,7 +38,7 @@ $call  ClearVisibleLines()
        I think I'll pass on those, but I do need your help. 
 
 {@}
-       You hand him the photo of the bite on the fish. 
+       You hand him the photo of the teeth marks on the fish. 
 
 {@Arjan}
        Sea lamprey. Huh. Some might call them... 
@@ -56,7 +56,7 @@ $call  ClearVisibleLines()
 
 {@Arjan}
        Sea lampreys are parasites, which means that they get their nutrients from another host organism.
-       In this case, the sea lamprey stick onto other fish through their teeth and then feed off the fish's bodily fluids. 
+       In this case, the sea lamprey stick onto other fish through their suction-cup like mouth and then feed off the fish's bodily fluids. 
 $call GiveEvidenceChip("Evidence-Lamprey-Discovered")
 
 {@You}
@@ -64,8 +64,8 @@ $call GiveEvidenceChip("Evidence-Lamprey-Discovered")
 
 {@Arjan}
        They can look scary, but parasites are an important part of the food chain.
-       The issue with sea lamprey in the Great Lakes is that they're outside their indigenous range.
-       The Department of Natural Resources has some more information on the indigenous range of sea lamprey, if you're interested. 
+       The issue with sea lamprey in the Great Lakes is that they are not native to this area and disrupt the environment.
+       The Department of Natural Resources has some more information on the native range of sea lamprey, if you're interested. 
 
 {@You}
        Thanks for the information, Arjan. I appreciate it. 
@@ -75,7 +75,7 @@ $call GiveEvidenceChip("Evidence-Lamprey-Discovered")
 
 {@}
        Taking the photo of the sea lamprey out of your pocket, you examine its strange, round smile. 
-       How come you return home and feel out of place, but it comes from far away and wins?
+       How come you return home and feel out of place, but a sea lamprey comes from far away and wins?
        
 
 // skip to end

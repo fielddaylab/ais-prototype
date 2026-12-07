@@ -24,9 +24,9 @@ $elseif global: troutFirst == false
 $endif
 
 {@Renato}
-       It's the population numbers for trout that you need, right?
-       The other fishers and I have been looking through the data, recently. It's been falling since the last few years. 
-       Currently, it's at about 23 million trout. But who knows what that'll be in the future.
+       The lake trout numbers in the area have been going down. 
+       When the sea lamprey arrived in the area, there was a big decrease in their population. 
+       The bigger the sea lamprey population got, the smaller the trout population became.
 $call GiveEvidenceChip("Evidence-Lake-Trout")
 
 {@You}

@@ -18,7 +18,7 @@ $call SetBackground("bg/fishing-docks-bg.png")
 $if global:ciscoFirst == false
        $if global:troutFirst == false
        {@}   
-              You find your uncles hauling nets of fish from their boat onto the dock. They seem exhausted, but they hide it when they see you. 
+              You find your uncles hauling fish from their boat onto the dock. They seem exhausted, but they hide it when they see you. 
 
        {@João}
               Querida, que bom te ver. What brings you back here?
@@ -28,7 +28,7 @@ $if global:ciscoFirst == false
               Do you have information on the populations of cisco and trout in the lake?
 
        {@João}
-              I've been keeping track of the population for cisco. Your uncle's been looking at trout. 
+              I can tell you about the cisco, but you'll have to ask your uncle about the trout. 
               So ask whichever one of us you want to know about first.
 
        {@You}
@@ -38,7 +38,7 @@ $if global:ciscoFirst == false
        $OnceChoice(P3_TroutPop_Note.Start, Ask about trout populations.)
        $else
        {@}
-              Your uncles are still hauling nets.
+              Your uncles are still unloading their boat.
        {@João}
               Ready to talk to me?
        $OnceChoice(P3_CiscoPop_Note.Start, Ask about cisco populations.)
@@ -46,17 +46,16 @@ $if global:ciscoFirst == false
 $elseif global:troutFirst == false
        $if global:ciscoFirst == false
         {@}   
-              You find your uncles hauling nets of fish from their boat onto the dock. They seem exhausted, but they hide it when they see you. 
+              You find your uncles hauling fish from their boat onto the dock. They seem exhausted, but they hide it when they see you. 
 
        {@João}
               Querida, que bom te ver. What brings you back here?
 
        {@You} 
-              I need some numbers, and I figure you'd be the best to ask. 
-              Do you have information on the populations of cisco and trout in the lake?
+              I need some info on the population of cisco and trout in this area.
 
        {@João}
-              I've been keeping track of the population for cisco. Your uncle's been looking at trout. 
+              I can tell you about the cisco, but you'll have to ask your uncle about the trout. 
               So ask whichever one of us you want to know about first.
 
        {@You}

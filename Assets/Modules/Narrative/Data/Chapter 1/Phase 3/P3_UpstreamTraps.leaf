@@ -62,7 +62,7 @@ $if global:dnrVisited = false
               Oh, and Paul? Good luck tonight, Mr. DJ!
 
        {@}
-              His quite grumble sounds more pleased than usual.
+              His quiet grumble sounds more pleased than usual.
        $set global:dnrVisited = true
 
 $else

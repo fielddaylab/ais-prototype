@@ -39,14 +39,14 @@ $call SetBackground("bg/field-station-lampricide-bg.png")
        Um, I'm here to ask you about something called lampricide?
 
 {@Claire}
-       Yes! LAMPRICIDE! We used to apply it to the tributaries around the lake!
+       Yes! LAMPRICIDE! We apply it to the tributaries around the lake!
        
 {@You}
        So, like, what <i>is</i> it?
 
 {@Claire}
        Firstly, you must understand the life cycle of sea lamprey! 
-       Sea lamprey eggs are laid in tributaries, which are small rivers that feed into the lake!
+       Sea lamprey eggs are laid in tributaries, which are rivers that feed into the lake!
        Sea lamprey spend the first four to five years as larvae buried in the riverbed, eating organic material that floats past them!
        The sea lamprey then swim towards the lake and spend 12-16 months there before returning to the tributary to spawn and die!
 
@@ -64,14 +64,14 @@ $call GiveEvidenceChip("Evidence-lampricide")
        We are ALL young at heart! I, too, am a young scientist!
 
 {@You}
-       Hmm. Well, if lampricide is so effective, why hasn't it been used recently?
+       Hmm. Well, if lampricide is so effective, why don't you use it more?
 
 {@}
        Claire's demeanor becomes more serious. 
 
 {@Claire}
-       After the pandemic, our lampricide program ended, and no new funding for lampricide has been given. 
-       Though lampricide is safe, it's also important to respect the wishes of indigenous peoples and local populations who would rather use other methods. 
+       During the pandemic, our program slowed down and we need to get more funding to build it back up.
+       Though lampricide is safe, it's also important to respect the wishes of local populations who might rather use other methods. 
 
 {@You}
        Hm. I can go to the town hall later and ask whether the town will give money for lampricide. 

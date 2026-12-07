@@ -95,8 +95,6 @@ $elseif global:downstreamFirst == false
               {@}
                      Claire is still tinkering with a trap in the river.
 
-              {@Claire}
-                     Young scientist! Do you have any more questions for me?
               $OnceChoice(P3_LampreyDownstream.Start, "So, when do sea lamprey go downstream?")
        $endif
 $endif

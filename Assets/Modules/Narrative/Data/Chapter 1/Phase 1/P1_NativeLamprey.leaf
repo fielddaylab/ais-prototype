@@ -25,35 +25,35 @@ $call  ClearVisibleLines()
        Mm, hello and welcome to the Department of Natural Resources. My name is Paul. How can I help you?
 
 {@You}
-       Um, hi, Paul. I'm from Sea Grant and was wondering if you could tell me a bit about the indigenous range of sea lamprey. 
+       Um, hi, Paul. I'm from Sea Grant and was wondering if you could tell me a bit about the native range of sea lamprey. 
 
 {@}
-       You show him the photo of the bite mark. 
+       You show him the photo of the teeth mark mark. 
        He stares at it like it's a tax return and not a fish with a hole in its side. 
 
 {@Paul}
        Mm, yes, sea lamprey. They evolved in the Atlantic Ocean. Mhm.
-       But in the 1800s, newly-built canals allowed the sea lamprey to reach the Great Lakes.
+       But canals allowed the sea lamprey to reach the Great Lakes.
        The sea lamprey and unsustainable fishing practices caused the population of other fish species to sharply decline. 
 
 {@You}
        How come?
        
 {@Paul}
-       Mm. The fish that evolved alongside the sea lamprey have defense mechanisms when bit.
-       But fish in the Great Lakes don't, so they are more likely to die.
-       Sea lamprey as a species aren't the issue. It's the fact that they were introduced into a struggling environment.
+       Mm. Sea lamprey don't generally kill their host fish in their native range because they co-evolved together.
+       But fish in the Great Lakes didn't, so they are more likely to die.
+       Sea lamprey as a species aren't the issue. It's the fact that they were introduced into an already struggling environment in the Great Lakes.
        
 {@You}
-       So why is this becoming a new issue now? I mean, the introduction was two hundred years ago. 
+       So why is this becoming a new issue now? I mean, they were introduced a long time ago. 
 
 {@Paul}
        Hm. There are many techniques that have successfully been used to control the sea lamprey population.
        But climate change has put the ecosystem here under stress.
-       Plus, during the pandemic, the control methods were stopped.
+       Plus, during the pandemic, the control methods were reduced.
 
 {@You}
-       So it's an issue of restarting those techniques to manage the population?
+       So it's an issue of increasing the use of those techniques to manage the population?
        Why not just try to, like, remove them all? Weren't things better in the past?
 
 {@}
@@ -67,18 +67,18 @@ $call  ClearVisibleLines()
        You blink at him. He might have smiled, but it's hard to tell. 
 
 {@Paul}
-       But to answer your question, no, we are not trying to remove all the sea lamprey. The point is to create ecological balance for all. 
+       But to answer your question, while it would be nice to remove all the sea lamprey, it's just not possible.
+       So we do the best we can.
 
 {@}
        You think about cool lake water lapping at your toes as a child. Of summers on boats and piers. 
-       The photo of the bitten fish burns a hole in your pocket. 
 
 {@You}
        I see. Thanks for your help, Paul. 
 
 {@Paul}
        Mm. Of course. Come back any time. 
-       And check out the Lampricide Field Station to look at restarting control methods. 
+       And check out the Lampricide Field Station to look at increasing control methods. 
        
 $call GiveEvidenceChip("Evidence-native-lamprey")
 

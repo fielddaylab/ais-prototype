@@ -51,17 +51,17 @@ $call SetBackground("bg/fishing-docks-bg.png")
 
 {@You}
        Anyway, um, I've actually come to ask for your help. 
-       You've been seeing more lamprey bites on your fish, right?
+       You've been seeing more lamprey marks on your fish, right?
 
 {@Renato}
        We have, yes. 
 
 {@João}
-       Some of the others have seen bites too.
+       Some of the others have seen marks too.
 
 {@You}
-       As part of my work, I'm trying to get more information on where fishers are seeing these bites. 
-       I'm starting a program where fishers can call in to a number at my work if they see sea lamprey bites.
+       As part of my work, I'm trying to get more information on where fishers are seeing these marks. 
+       I'm starting a program where fishers can call in to a number at my work if they see sea lamprey marks.
        Would you be willing to spread this information to the others?
 
 {@Renato}

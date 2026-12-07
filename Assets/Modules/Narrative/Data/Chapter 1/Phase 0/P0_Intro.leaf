@@ -37,9 +37,9 @@ $set global:corpsVisited = false
 
 // TODO: Rest of thread here
 {@You} 
-       </i>I had this recurring dream, when I was a kid, about sea lamprey.</i>
-       </i>I think it was something about their teeth that really got to me.</i> 
-       </i>Maybe sleeping in my childhood bed again is what brought the dream back.</i> 
+       <i>I had this recurring dream, when I was a kid, about sea lamprey.</i>
+       <i>I think it was something about their teeth that really got to me.</i> 
+       <i>Maybe sleeping in my childhood bed again is what brought the dream back.</i> 
 
 {@}
        You stand in front of the mirror you dented at 15, brushing your hair.
@@ -69,7 +69,8 @@ $set global:corpsVisited = false
 $call SetBackground("bg/sea-grant-office-bg.png")
 
 {@}
-       An older woman waits for you by the front door. Her badge says "Program Director". //title subject to change
+       It doesn't take you long to reach your new office at the Sea Grant building. 
+       An older woman is already waiting for you. Her badge says "Program Director". //title subject to change
 
 {@Saoirse}
        Ana, right?
@@ -86,7 +87,7 @@ $call SetBackground("bg/sea-grant-office-bg.png")
 {@Saoirse}
        Well, I hope working with us will be a good first experience post-college. 
        Speaking of working, you'll have to get started right away.
-       Local fishermen have been reporting bites on their fish. The fish they <i>can</i> catch, that is. 
+       Local fishermen have been reporting strange teeth marks on their fish. The fish they <i>can</i> catch, that is. 
 
 {@}
        She hands you a photo. //insert photo of sea lamprey bite
@@ -106,7 +107,7 @@ $call SetBackground("bg/sea-grant-office-bg.png")
 {@Saoirse}
        You're in luck. There are plenty of people around here who have all the information you'll need. 
        Here, take this map. //map icon appears here maybe?
-       As you learn more, you'll also gain certifications to manage the sea lamprey population. 
+       As you learn more, you'll also gather information you can use to help manage the sea lamprey population. 
        $call SetTime(16)
 
 {@You}
@@ -120,7 +121,7 @@ $call SetBackground("bg/sea-grant-office-bg.png")
 
 {@You}
        I hope so. 
-       <i>No time like the present, huh.</i>
+       <i>No time like the present.</i>
 
 {@}
        You begin.

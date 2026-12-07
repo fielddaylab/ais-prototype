@@ -66,16 +66,16 @@ $call SetBackground("bg/army-corps-bg.png")
 
 {@Robertson}
        Yes, ma'am, they were. We helped reduce the population by 90%. Nothin' if not efficient. //receive evidence chip
-       Hasn't been so much work done lately, but we're always ready to restart. 
+       Hasn't been so much work done lately, but we're always ready to ramp things up again. 
        $call GiveEvidenceChip("Evidence-awareness-program")
 
 {@You}
        Well, I'm creating an intervention plan for managing sea lamprey populations. Have any advice?
 
 {@Robertson}
-       'Course I do, ma'am. All those things I mentioned earlier - barriers, traps, the like - restarting 'em will help. 
+       'Course I do, ma'am. All those things I mentioned earlier - barriers, traps, the like - adding more of 'em will help. 
        In the meantime, though, getting the locals onboard will help lots. 
-       If they can tell us where they are seeing bites, that can help us identify tributaries to target. 
+       If they can tell us where they are seeing marks, that can help us identify tributaries to target. 
 
 {@You}
        That can be done. I know some people down at the docks. 

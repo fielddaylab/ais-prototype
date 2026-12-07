@@ -25,8 +25,6 @@ $if global:upstreamFirst == false
        {@Claire}
               If you have any other questions, I'm happy to answer them, but I know you can be quite busy!
 
-       {@You}
-              Let's see...
        $set global:downstreamFirst = true
 
 $elseif global:upstreamFirst == true
